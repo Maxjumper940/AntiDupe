@@ -1,0 +1,22 @@
+name: AntiDupe
+version: 1.1.0
+main: dev.antidupe.AntiDupe
+api-version: '1.21'
+authors: [MaxJumper_, Casual_DAViD]
+description: Detects duplicated items (snapshot-confirmed) and logs where the dupe happened.
+commands:
+  antidupe:
+    description: AntiDupe admin command
+    usage: /antidupe <scan|recent|activity|untag|reload>
+    aliases: [ad]
+    permission: antidupe.admin
+permissions:
+  antidupe.admin:
+    description: Use /antidupe
+    default: op
+  antidupe.alert:
+    description: Receive dupe alerts in chat
+    default: op
+  antidupe.bypass:
+    description: Player is never scanned
+    default: op

@@ -1,0 +1,32 @@
+# AntiDupe
+# Every unstackable item (tools, armor, shulker boxes, totems, elytra...) gets an
+# invisible unique ID. If the same ID is ever found in two places at once, that's
+# a dupe: it gets logged to plugins/AntiDupe/dupes.log with both locations and
+# the recent activity of the players involved (so you can see HOW it was duped).
+
+# How often (seconds) to scan every online player's inventory.
+scan-interval-seconds: 10
+
+# What to do with the duplicate copy:
+#   LOG    - only log it (the copy gets a new ID and is marked as a dupe)
+#   REMOVE - log it and delete the copy
+action: LOG
+
+# Also flag stacks bigger than their max size (e.g. 127 diamonds in one slot).
+check-illegal-stacks: true
+
+# Leave empty to track ALL unstackable items. Otherwise only these materials.
+track-only: []
+#  - NETHERITE_SWORD
+#  - ELYTRA
+
+# Unstackable materials to never track.
+ignore:
+  - WRITABLE_BOOK
+
+# Creative players can clone items with middle-click. When true, items they
+# clone get a fresh ID so it isn't reported as a dupe.
+retag-creative-clones: true
+
+# Worlds AntiDupe stays out of (e.g. kit/duel/minigame worlds that hand out copies of items).
+ignore-worlds: []
